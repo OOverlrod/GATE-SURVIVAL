@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82a3d7cfc3e19c0419abe452f30debd9, type: 3}
+  m_Name: Quest_Main_Scenario
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.QuestData
+  questStages:
+  - {fileID: 11400000, guid: f0ce1234816bf5b4b957a24b64931f26, type: 2}
+  - {fileID: 11400000, guid: 3152cc245c1dd5f41abb95aa99b6a009, type: 2}
+  - {fileID: 11400000, guid: be32634a29a407d4093e381dbbe2e939, type: 2}
+  - {fileID: 11400000, guid: bbe87bfda953bf046827b91c6c01b706, type: 2}
+  - {fileID: 11400000, guid: e9ac8b4d765258d4da271808a91f1f6a, type: 2}
+  - {fileID: 11400000, guid: e3d53705f5e4b1447a2fb04daa594aef, type: 2}
+  - {fileID: 11400000, guid: 5b3854a3fd421f34481f4e51a396ce93, type: 2}
+  - {fileID: 11400000, guid: 25deb2405bdaf054f809f6f4c59131e1, type: 2}
+  - {fileID: 11400000, guid: 5096a97d8f8a2944186c270ecffa84ad, type: 2}
+  - {fileID: 11400000, guid: 7410c8d161427fd4987dd50d1c681f21, type: 2}
+  - {fileID: 11400000, guid: e1b39a04c789a8348850cc159b176117, type: 2}
+  - {fileID: 11400000, guid: 966346353f6ad884587b648345489234, type: 2}
+  - {fileID: 11400000, guid: 37da7f2be0df0ab4f9c84924aa1755e3, type: 2}
+  nextStageDelay: 1

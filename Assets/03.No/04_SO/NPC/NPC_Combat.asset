@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb2642e20bf16684cb5164eef95bca20, type: 3}
+  m_Name: NPC_Combat
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.NPCData
+  characterName: NPC_Combat
+  maxHealth: 200
+  attack: 10
+  currentMaxHealth: 0
+  currentAttack: 0
+  hireGold: 50
+  attackRange: 15
+  upgradeGold: 50
+  upgradeHealthBonus: 100
+  upgradeAttackBonus: 5
+  upgradeRangeBonus: 2
+  maxUpgradeLevel: 3
+  currentAttackRange: 0
+  upgradeLevel: 0

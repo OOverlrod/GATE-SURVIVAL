@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7933305025275964610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 130dca44caed3f444a34af97f17e55cd, type: 3}
+  m_Name: AttackNode
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.BT.AttackNode
+  nodeState: 2
+  guid: 34c251b5-d7d8-444f-87dc-178ffb45f81b
+  position: {x: 177.6, y: 306.73602}
+  controller: {fileID: 0}
+  children: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8079c464858a5754c9646ac2f6846b9f, type: 3}
+  m_Name: BT_Patrol_Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.BT.BehaviorTree
+  nodes:
+  - {fileID: -7933305025275964610}
+  - {fileID: 8407858145841802866}
+  - {fileID: 3854660331438331429}
+  - {fileID: 3087682892639226580}
+  - {fileID: 6010089073024540029}
+  rootNode: {fileID: 3087682892639226580}
+--- !u!114 &3087682892639226580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7372eb880fc9ec84281006a10464c446, type: 3}
+  m_Name: RootNode
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.BT.RootNode
+  nodeState: 1
+  guid: 4f58400f-fa04-4116-a457-ee3c3f9de3ad
+  position: {x: 316.80002, y: 63.536003}
+  controller: {fileID: 0}
+  children:
+  - {fileID: 6010089073024540029}
+--- !u!114 &3854660331438331429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2126e04bfdf84748a923465f2bc99f6, type: 3}
+  m_Name: PatrolNode
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.BT.PatrolNode
+  nodeState: 1
+  guid: f419c699-1c54-4e32-973e-48cf159a789c
+  position: {x: 452.80002, y: 306.73602}
+  controller: {fileID: 0}
+  children: []
+--- !u!114 &6010089073024540029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fae6cdde26eebe43ad476bbd326b5b1, type: 3}
+  m_Name: SelectorNode
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.BT.SelectorNode
+  nodeState: 1
+  guid: 29490759-e7f4-461c-9f91-f3a259b73824
+  position: {x: 306.40002, y: 174.73601}
+  controller: {fileID: 0}
+  children:
+  - {fileID: -7933305025275964610}
+  - {fileID: 8407858145841802866}
+  - {fileID: 3854660331438331429}
+--- !u!114 &8407858145841802866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3de75e07c8197b048927d186c685aec5, type: 3}
+  m_Name: ChaseNode
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.BT.ChaseNode
+  nodeState: 2
+  guid: 987ae990-dfd7-46d2-b7bf-67a6ffa010a3
+  position: {x: 316.80002, y: 306.73602}
+  controller: {fileID: 0}
+  children: []

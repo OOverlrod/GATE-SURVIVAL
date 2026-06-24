@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcc409ce56940aa4ba499e3b0ddbbace, type: 3}
+  m_Name: Magic_Piercing
+  m_EditorClassIdentifier: Assembly-CSharp::Seokmin.PiercingMagicData
+  magicName: Piercing Magic
+  description: Skill Q
+  magicIcon: {fileID: 0}
+  damage: 20
+  speed: 35
+  cooldown: 5
+  isUnlocked: 1
+  lifeTime: 5
+  projectilePrefab: {fileID: 7739831901937205453, guid: 4d6e30a2c8f792445b7105f2e73da491, type: 3}
